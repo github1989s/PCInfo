@@ -1,0 +1,11 @@
+# Generated reports (contain product keys & Wi-Fi passwords - never commit)
+PC-Report-*.html
+PC-Report-*.json
+
+# Portable Python downloaded on first run (Windows, when no Python is installed)
+runtime/
+runtime.zip
+
+# Python caches
+__pycache__/
+*.pyc
